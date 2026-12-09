@@ -1,0 +1,7 @@
+{
+  "appPathRegex": ".*\\\\TikTok LIVE Studio\\\\.*",
+  "appProcessName": "TikTok LIVE Studio",
+  "appExe": "TikTok LIVE Studio.exe",
+  "vpnAdapterPattern": "TAP|Wintun|WireGuard|OpenVPN|VPN|TUN|Proton|Nord|Express|Surfshark|Vpnify",
+  "singBoxPath": ""
+}
